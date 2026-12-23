@@ -123,19 +123,15 @@ a { color: var(--link); }
 .approach p + p { margin-top: 16px; }
 
 /* projects */
-.projects-head { display: flex; justify-content: space-between; align-items: end; gap: 16px; flex-wrap: wrap; }
-.projects-head .section-head { margin-bottom: 28px; }
-.projects-track { --project-pad: max(var(--gutter), calc((100% - 1080px) / 2)); display: flex; gap: 20px; overflow-x: auto; list-style: none; margin: 0; padding: 0 var(--project-pad) 18px; scroll-padding-inline: var(--project-pad); scroll-snap-type: x mandatory; scrollbar-width: thin; scrollbar-color: var(--line) transparent; overscroll-behavior-x: contain; }
-.project { flex: 0 0 min(84vw, 420px); min-width: 0; overflow: hidden; scroll-snap-align: start; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 8px 24px rgba(27, 24, 64, .08); }
-.project-image { position: relative; background: var(--line); }
-.project img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
-.project-tag { position: absolute; left: 14px; bottom: 14px; max-width: calc(100% - 28px); background: rgba(16, 14, 42, .84); color: #fff; padding: 5px 10px; font-size: .75rem; font-weight: 700; letter-spacing: .06em; }
-.project-body { padding: 20px 22px 24px; display: grid; gap: 10px; }
-.project .area { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; padding-bottom: 12px; border-bottom: 1px solid var(--line); color: var(--muted); font-size: .76rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
-.project .area strong { color: var(--fg); font-family: var(--font-display); font-size: 1.55rem; font-weight: 400; letter-spacing: 0; line-height: 1.1; white-space: nowrap; }
-.project .area small { color: var(--muted); font-family: var(--font-body); font-size: .72rem; letter-spacing: .06em; margin-left: 5px; }
-.project h3 { font-size: 1.18rem; }
-.project-description { color: var(--muted); font-size: .95rem; }
+.projects-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; list-style: none; padding: 0; margin: 0; }
+.project { background: var(--surface); border: 1px solid var(--line); display: grid; align-content: start; min-width: 0; }
+.section.alt .project { background: var(--bg); }
+.project img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: var(--line); }
+.project-body { padding: 20px 22px 24px; display: grid; gap: 4px; }
+.project .area { font-family: var(--font-display); font-size: 1.9rem; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.project .area small { font-family: var(--font-body); font-size: .8rem; color: var(--muted); letter-spacing: .08em; margin-left: 6px; }
+.project h3 { font-size: 1.15rem; margin-top: 6px; }
+.project p { color: var(--muted); font-size: .95rem; }
 
 /* night band: astro and numerology */
 .night { background-color: var(--night); color: var(--night-fg);
@@ -226,6 +222,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
   .about .wrap { grid-template-columns: 1fr; }
   .portrait { max-width: 300px; }
   .elements { grid-template-columns: repeat(2, 1fr); }
+  .projects-grid { grid-template-columns: 1fr; }
   .nav { width: 100%; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
