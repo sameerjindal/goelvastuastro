@@ -1,9 +1,85 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://goelvastuastro.com/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://goelvastuastro.com/assets/img/photos/land-soil-and-water-check.webp</image:loc>
+      <image:caption>Soil and water check on farmland</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://goelvastuastro.com/assets/img/photos/yurvie-warehouse-roorkee.webp</image:loc>
+      <image:caption>Yurvie Packaging, Roorkee: warehouse walkthrough</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://goelvastuastro.com/assets/img/photos/residential-living-room-direction-reading.webp</image:loc>
+      <image:caption>Direction reading in a living room</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://goelvastuastro.com/assets/img/photos/events-award-ceremony.webp</image:loc>
+      <image:caption>Receiving an award and certificate</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://goelvastuastro.com/assets/img/photos/yacca-building-roorkee.webp</image:loc>
+      <image:caption>Yacca Pharmaceuticals, Roorkee: factory building and entrance</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://goelvastuastro.com/assets/img/photos/land-foundation-stage-visit.webp</image:loc>
+      <image:caption>Site visit at foundation stage</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://goelvastuastro.com/assets/img/photos/padmja-residence-greater-noida.webp</image:loc>
+      <image:caption>Dr. Padmja Mohan, Greater Noida: residence plus commercial building</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://goelvastuastro.com/assets/img/photos/industrial-factory-floor-visit.webp</image:loc>
+      <image:caption>Production floor visit</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://goelvastuastro.com/assets/img/photos/land-soil-sample.webp</image:loc>
+      <image:caption>Examining a soil sample during a land check</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://goelvastuastro.com/assets/img/photos/residential-bathroom-assessment.webp</image:loc>
+      <image:caption>Room-by-room assessment of a bathroom</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://goelvastuastro.com/assets/img/photos/yacca-warehouse-roorkee.webp</image:loc>
+      <image:caption>Yacca Pharmaceuticals, Roorkee: warehouse layout review</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://goelvastuastro.com/assets/img/photos/events-in-conversation.webp</image:loc>
+      <image:caption>A seated conversation</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://goelvastuastro.com/assets/img/photos/residential-kitchen-renovation-review.webp</image:loc>
+      <image:caption>Kitchen layout review during renovation</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://goelvastuastro.com/assets/img/photos/yurvie-production-roorkee.webp</image:loc>
+      <image:caption>Yurvie Packaging, Roorkee: production floor visit</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://goelvastuastro.com/assets/img/photos/industrial-factory-building-noida-sector-63.webp</image:loc>
+      <image:caption>Factory building, Sector 63, Noida</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://goelvastuastro.com/assets/img/photos/residential-entrance-review.webp</image:loc>
+      <image:caption>New home visit before finishing work</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://goelvastuastro.com/assets/img/photos/yacca-site-visit-roorkee.webp</image:loc>
+      <image:caption>Yacca Pharmaceuticals, Roorkee: storage hall walkthrough</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://goelvastuastro.com/assets/img/photos/residential-rooftop-inspection.webp</image:loc>
+      <image:caption>Rooftop inspection</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://goelvastuastro.com/assets/img/photos/yacca-storage-hall-roorkee.webp</image:loc>
+      <image:caption>Yacca Pharmaceuticals, Roorkee: storage hall inspection</image:caption>
+    </image:image>
   </url>
 </urlset>
