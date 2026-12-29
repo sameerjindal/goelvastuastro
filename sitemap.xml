@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://goelvastuastro.com/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -80,6 +80,14 @@
     <image:image>
       <image:loc>https://goelvastuastro.com/assets/img/photos/yacca-storage-hall-roorkee.webp</image:loc>
       <image:caption>Yacca Pharmaceuticals, Roorkee: storage hall inspection</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://goelvastuastro.com/assets/img/photos/industrial-shed-rusted-roof-site-assessment.webp</image:loc>
+      <image:caption>Industrial shed: roof and structure assessment</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://goelvastuastro.com/assets/img/photos/residential-home-visit-entrance-hall.webp</image:loc>
+      <image:caption>Home visit: entrance hall and living area</image:caption>
     </image:image>
   </url>
 </urlset>
